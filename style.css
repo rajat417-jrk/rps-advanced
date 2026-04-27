@@ -1,0 +1,37 @@
+body {
+  font-family: Arial;
+  text-align: center;
+  background: linear-gradient(135deg, #4facfe, #00f2fe);
+  color: white;
+  transition: 0.3s;
+}
+
+.container {
+  margin-top: 80px;
+}
+
+button {
+  font-size: 30px;
+  padding: 15px;
+  margin: 10px;
+  border: none;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+button:hover {
+  transform: scale(1.1);
+}
+
+.score {
+  display: flex;
+  justify-content: center;
+  gap: 30px;
+  font-size: 20px;
+}
+
+.dark {
+  background: #121212;
+  color: #fff;
+}
